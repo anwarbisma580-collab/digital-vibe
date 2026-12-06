@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal AI Digital Twin Portfolio Website — Explore skills, projects, continuous learning, and chat with the AI assistant." />
+  <title>Personal AI Digital Twin Portfolio</title>
+
+  <!-- Typography: Elegant Serif for headings + Clean Sans-Serif for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="set.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" id="brand-logo" aria-label="Go to top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="nav-brand-name">Portfolio</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects-learning" class="nav-link">Projects &amp; Learning</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-cyan-outline btn-nav-ai" id="nav-open-chat">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Ask AI Twin
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Global profile load error banner (hidden unless fetch fails) -->
+    <div id="profile-error-banner" class="profile-error-banner" role="alert" hidden></div>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="section hero-section" aria-labelledby="hero-name">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill" id="hero-availability">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span id="hero-availability-text">Loading availability...</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">Loading Profile...</h1>
+          <p class="hero-subtitle" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+
+          <div class="hero-meta" id="hero-meta"></div>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary-glow" id="hero-open-chat">
+              Chat with My AI Twin
+            </button>
+            <a href="#projects-learning" class="btn btn-secondary-amethyst">
+              Explore Projects &amp; Learning
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-twin-card glass-card" aria-label="Digital Twin Summary">
+          <div class="twin-card-header">
+            <span class="twin-badge">AI Digital Twin</span>
+            <span class="twin-status" id="twin-status-label">Grounded in profile.json</span>
+          </div>
+          <p class="twin-card-intro" id="twin-card-intro">
+            Ask my AI assistant anything about my frontend foundation, React.js learning journey, AI-assisted workflow, or projects.
+          </p>
+          <div class="twin-quick-prompts" id="hero-quick-prompts" aria-label="Quick questions for AI assistant"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Identity &amp; Vision</span>
+          <h2 class="section-title" id="about-heading">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-narrative-card">
+            <p class="about-lead" id="about-short"></p>
+            <p class="about-body" id="about-full"></p>
+          </article>
+
+          <div class="about-side-column">
+            <article class="glass-card about-goal-card">
+              <h3 class="card-heading">Career Goal</h3>
+              <p class="about-goal-text" id="about-career-goal"></p>
+            </article>
+
+            <article class="glass-card about-interests-card">
+              <h3 class="card-heading">Areas of Interest</h3>
+              <ul class="tag-list" id="about-interests-list"></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Capabilities &amp; Toolkit</span>
+          <h2 class="section-title" id="skills-heading">Skills</h2>
+          <p class="section-description">
+            Structured across foundational frontend technologies, AI-assisted workflows, development practices, and creative tools.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Projects & Continuous Learning Section -->
+    <section id="projects-learning" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Hands-On Work &amp; Growth</span>
+          <h2 class="section-title" id="projects-heading">Projects &amp; Continuous Learning</h2>
+          <p class="section-description">
+            Practical web development projects alongside academic education and ongoing technical training.
+          </p>
+        </div>
+
+        <div class="projects-subsection">
+          <h3 class="subsection-title">Featured Projects</h3>
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+
+        <div class="learning-grid">
+          <article class="glass-card journey-card">
+            <h3 class="subsection-title">Education</h3>
+            <div class="timeline-list" id="education-list"></div>
+          </article>
+
+          <article class="glass-card journey-card">
+            <h3 class="subsection-title">Training &amp; Continuous Learning</h3>
+            <ul class="learning-list" id="learning-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Connect</span>
+          <h2 class="section-title" id="contact-heading">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info-card">
+            <h3 class="card-heading">Let&rsquo;s Work Together</h3>
+            <p class="contact-intro" id="contact-message"></p>
+
+            <dl class="contact-details">
+              <div class="contact-detail-row">
+                <dt>Email</dt>
+                <dd>
+                  <a href="#" id="contact-email-link" class="contact-email-link">Loading...</a>
+                </dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Location</dt>
+                <dd id="contact-location"></dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Preferred Method</dt>
+                <dd id="contact-preferred"></dd>
+              </div>
+            </dl>
+
+            <div class="social-links-wrap" id="social-links-wrap" hidden>
+              <h4 class="social-heading">Profiles</h4>
+              <div class="social-links" id="social-links"></div>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form" id="contact-form" novalidate>
+            <h3 class="card-heading">Send a Message</h3>
+
+            <div class="form-group">
+              <label for="contact-name-input">Your Name</label>
+              <input
+                type="text"
+                id="contact-name-input"
+                name="name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email-input">Your Email</label>
+              <input
+                type="email"
+                id="contact-email-input"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="error-email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message-input">Message</label>
+              <textarea
+                id="contact-message-input"
+                name="message"
+                rows="5"
+                placeholder="Share details about your project, collaboration, or opportunity..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-status" id="contact-form-status" role="status" aria-live="polite" hidden></div>
+
+            <button type="submit" class="btn btn-primary-glow btn-submit" id="contact-submit-btn">
+              <span class="btn-label">Send Message</span>
+              <span class="btn-spinner" aria-hidden="true" hidden></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">Personal AI Digital Twin Portfolio</p>
+      <a href="#hero" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- 6. AI Chat Assistant Widget -->
+  <div class="chatbot-wrapper" id="chatbot-wrapper">
+    <button
+      type="button"
+      class="chatbot-launcher"
+      id="chatbot-launcher"
+      aria-label="Open AI Chat Assistant"
+      aria-expanded="false"
+      aria-controls="chatbot-panel"
+    >
+      <span class="launcher-icon" aria-hidden="true">&#10022;</span>
+      <span class="launcher-label">AI Twin</span>
+    </button>
+
+    <section
+      class="chatbot-panel glass-card"
+      id="chatbot-panel"
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="chatbot-title"
+      aria-hidden="true"
+    >
+      <header class="chatbot-header">
+        <div class="chatbot-identity">
+          <span class="chatbot-avatar" aria-hidden="true">AI</span>
+          <div>
+            <h2 class="chatbot-title" id="chatbot-title">AI Assistant</h2>
+            <p class="chatbot-subtitle" id="chatbot-subtitle">Portfolio Knowledge Assistant</p>
+          </div>
+        </div>
+        <div class="chatbot-header-actions">
+          <button
+            type="button"
+            class="chatbot-icon-btn"
+            id="chatbot-reset-btn"
+            title="Reset conversation"
+            aria-label="Reset conversation"
+          >
+            &#8635;
+          </button>
+          <button
+            type="button"
+            class="chatbot-icon-btn"
+            id="chatbot-close-btn"
+            title="Close chat"
+            aria-label="Close AI Chat Assistant"
+          >
+            &times;
+          </button>
+        </div>
+      </header>
+
+      <div class="chatbot-messages" id="chatbot-messages" aria-live="polite"></div>
+
+      <div class="chatbot-suggestions" id="chatbot-suggestions" aria-label="Suggested questions"></div>
+
+      <div class="chatbot-typing" id="chatbot-typing" hidden aria-live="polite">
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+        <span class="typing-label">Thinking...</span>
+      </div>
+
+      <form class="chatbot-input-bar" id="chatbot-form">
+        <label class="sr-only" for="chatbot-input">Ask a question about this portfolio</label>
+        <input
+          type="text"
+          id="chatbot-input"
+          placeholder="Ask about skills, projects, or contact..."
+          autocomplete="off"
+          maxlength="500"
+        />
+        <button type="submit" class="chatbot-send-btn" id="chatbot-send-btn" aria-label="Send message">
+          Send
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="practice.js" defer></script>
+</body>
+</html>

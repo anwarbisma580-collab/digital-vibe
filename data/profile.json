@@ -1,0 +1,217 @@
+
+{
+  "personalInfo": {
+    "name": "Bisma Anwar",
+    "professionalTitle": "Aspiring Frontend Developer",
+    "tagline": "Building modern, responsive and interactive web experiences with code and AI.",
+    "email": "Anwerbisma580@gmail.com",
+    "location": "Karachi, Pakistan",
+    "availability": "Open to learning opportunities, collaborations and freelance projects",
+    "languages": [
+      "English",
+      "Urdu"
+    ]
+  },
+
+  "about": {
+    "shortDescription": "I am an aspiring frontend developer with a strong interest in modern web technologies, creative problem-solving and AI-assisted development.",
+    "fullDescription": "I have foundational knowledge of HTML5, CSS3 and JavaScript and am currently expanding my skills in React.js. I enjoy building responsive and interactive web applications and exploring how AI tools can improve the development workflow. Through hands-on practice, I have worked with GitHub Copilot and Google Antigravity and developed a commercial website with dynamic project rendering and cart updating functionality. I am continuously learning, experimenting and improving my development skills.",
+    "interests": [
+      "Frontend Development",
+      "React.js Development",
+      "AI-Assisted Development",
+      "Vibe Engineering",
+      "UI/UX Design",
+      "Creative Problem Solving",
+      "Technology and Innovation"
+    ],
+    "careerGoal": "To grow as a skilled frontend developer, build meaningful digital products and gain practical experience working on real-world projects."
+  },
+
+  "education": [
+    {
+      "institution": "SMB Fatima Jinnah Government Girls College",
+      "qualification": "Intermediate",
+      "field": "Pre-Engineering / Mathematics",
+      "status": "In Progress"
+    },
+    {
+      "institution": "Beaconhouse School System",
+      "campus": "North Nazimabad",
+      "qualification": "Matriculation",
+      "completionYear": 2025,
+      "status": "Completed"
+    }
+  ],
+
+  "technicalSkills": {
+    "frontendDevelopment": {
+      "title": "Frontend Development",
+      "skills": [
+        {
+          "name": "HTML5",
+          "level": "Foundational"
+        },
+        {
+          "name": "CSS3",
+          "level": "Foundational"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Foundational"
+        },
+        {
+          "name": "React.js",
+          "level": "Currently Learning"
+        }
+      ]
+    },
+
+    "aiAndDevelopmentTools": {
+      "title": "AI-Assisted Development",
+      "skills": [
+        "GitHub Copilot",
+        "Google Antigravity",
+        "Vibe Engineering with React.js",
+        "Generative AI Tools",
+        "AI-Assisted Coding",
+        "Prompt Engineering"
+      ]
+    },
+
+    "developmentSkills": {
+      "title": "Development Practices",
+      "skills": [
+        "Responsive Web Design",
+        "Dynamic Project Rendering",
+        "Shopping Cart Functionality",
+        "JavaScript DOM Manipulation",
+        "Website Deployment",
+        "Frontend Development"
+      ]
+    },
+
+    "creativeTools": {
+      "title": "Creative and Productivity Tools",
+      "skills": [
+        "Canva",
+        "Microsoft PowerPoint",
+        "Microsoft Word",
+        "Visual Composition",
+        "Content Creation"
+      ]
+    },
+
+    "softSkills": {
+      "title": "Professional Skills",
+      "skills": [
+        "Communication",
+        "Problem Solving",
+        "Adaptability",
+        "Time Management",
+        "Creative Thinking",
+        "Reading and Writing"
+      ]
+    }
+  },
+
+  "projects": [
+    {
+      "id": 1,
+      "name": "Commercial Website",
+      "category": "Web Development",
+      "description": "A commercial website developed through hands-on practice, focusing on interactive functionality and dynamic content rendering.",
+      "features": [
+        "Dynamic project rendering",
+        "Shopping cart updating functionality",
+        "Interactive user interface",
+        "Responsive website layout"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "deployment": "Deployed website",
+      "liveUrl": "",
+      "githubUrl": "",
+      "image": "",
+      "status": "Completed"
+    }
+  ],
+
+  "trainingAndLearning": [
+    {
+      "name": "Agentic AI Course",
+      "status": "Enrolled",
+      "year": 2026
+    },
+    {
+      "name": "React.js Development",
+      "status": "Currently Learning"
+    },
+    {
+      "name": "Vibe Engineering with React.js",
+      "status": "Currently Practicing"
+    },
+    {
+      "name": "Web Development and Digital Skills",
+      "status": "Ongoing Learning"
+    },
+    {
+      "name": "Prompt Engineering",
+      "status": "Practicing"
+    }
+  ],
+
+  "socialLinks": {
+    "github": "",
+    "linkedin": "https://www.linkedin.com/in/bisma-muhammad-anwar-1b1044449?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "instagram": "",
+    "portfolio": ""
+  },
+
+  "contact": {
+    "email": "Anwerbisma580@gmail.com",
+    "location": "Karachi, Pakistan",
+    "preferredMethod": "Email",
+    "message": "Have a project, collaboration or opportunity in mind? Feel free to get in touch."
+  },
+
+  "chatbotInstructions": {
+    "assistantName": "Bisma's AI Assistant",
+    "welcomeMessage": "Hi! Welcome to Bisma's portfolio. I'm her AI assistant. Ask me about her development skills, projects, learning journey or experience!",
+    "purpose": "Answer visitor questions about Bisma's professional profile and portfolio.",
+    "knowledgeSource": "profile.json",
+    "allowedTopics": [
+      "Personal introduction",
+      "Education",
+      "Technical skills",
+      "React.js learning journey",
+      "AI-assisted development",
+      "Development tools",
+      "Projects",
+      "Project features",
+      "Professional interests",
+      "Contact information"
+    ],
+    "responseRules": [
+      "Use the information provided in profile.json as the source of truth.",
+      "Give concise, friendly and professional answers.",
+      "Never invent skills, qualifications, experience or achievements.",
+      "Do not claim that currently learning technologies are professional-level skills.",
+      "If information is unavailable, clearly state that it has not been provided.",
+      "Politely redirect unrelated questions towards Bisma's portfolio.",
+      "Provide the portfolio email address when visitors ask how to contact Bisma."
+    ],
+    "suggestedQuestions": [
+      "Who is Bisma?",
+      "What are her frontend development skills?",
+      "Is she learning React.js?",
+      "Which AI coding tools does she use?",
+      "Tell me about her commercial website project.",
+      "What functionalities has she implemented?",
+      "How can I contact her?"
+    ]
+  }
+}

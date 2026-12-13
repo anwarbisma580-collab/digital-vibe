@@ -18,14 +18,14 @@
     "fullDescription": "I have foundational knowledge of HTML5, CSS3 and JavaScript and am currently expanding my skills in React.js. I enjoy building responsive and interactive web applications and exploring how AI tools can improve the development workflow. Through hands-on practice, I have worked with GitHub Copilot and Google Antigravity and developed a commercial website with dynamic project rendering and cart updating functionality. I am continuously learning, experimenting and improving my development skills.",
     "interests": [
       "Frontend Development",
-      "React.js Development",
+      "node.js Development",
       "AI-Assisted Development",
-      "Vibe Engineering",
+      "Vibe Engineering with AI agents",
       "UI/UX Design",
       "Creative Problem Solving",
       "Technology and Innovation"
     ],
-    "careerGoal": "To grow as a skilled frontend developer, build meaningful digital products and gain practical experience working on real-world projects."
+    "careerGoal": "To grow as a skilled full stack developer with AI integration, build meaningful digital products and gain practical experience working on real-world projects."
   },
 
   "education": [
@@ -40,7 +40,7 @@
       "campus": "North Nazimabad",
       "qualification": "Matriculation",
       "completionYear": 2025,
-      "status": "Completed"
+      "status": "Completed with A Grade"
     }
   ],
 
@@ -72,7 +72,7 @@
       "skills": [
         "GitHub Copilot",
         "Google Antigravity",
-        "Vibe Engineering with React.js",
+        "Vibe Engineering with AI Agents",
         "Generative AI Tools",
         "AI-Assisted Coding",
         "Prompt Engineering"
@@ -130,7 +130,8 @@
       "technologies": [
         "HTML5",
         "CSS3",
-        "JavaScript"
+        "JavaScript",
+        "node.js in progress"
       ],
       "deployment": "Deployed website",
       "liveUrl": "",
@@ -146,16 +147,21 @@
       "status": "Enrolled",
       "year": 2026
     },
+     {
+      "name": "Gen AI Course",
+      "status": "Enrolled",
+      "year": 2026
+    },
     {
-      "name": "React.js Development",
+      "name": "Node.js Development",
       "status": "Currently Learning"
     },
     {
-      "name": "Vibe Engineering with React.js",
+      "name": "Vibe Engineering with AI agents",
       "status": "Currently Practicing"
     },
     {
-      "name": "Web Development and Digital Skills",
+      "name": "Web Development",
       "status": "Ongoing Learning"
     },
     {
